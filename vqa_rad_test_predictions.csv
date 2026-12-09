@@ -1,0 +1,240 @@
+﻿qid,image_name,image_organ,q_clean,a_clean,pred_model_1,pred_model_2,correct_model_1,correct_model_2
+1757,synpic22828.jpg,ABD,is the transverse colon in view?,yes,yes,yes,True,True
+1239,synpic27646.jpg,CHEST,is there lymphadenopathy?,no,yes,no,False,True
+37,synpic26158.jpg,ABD,was the arterial contrast phase selected?,yes,yes,yes,True,True
+1376,synpic100176.jpg,CHEST,is the heart border normal?,no,no,no,True,True
+9,synpic28602.jpg,CHEST,is there blunting of the costovertebral angles?,no,no,no,True,True
+606,synpic46943.jpg,HEAD,can a diagnosis or impression be made in this plane?,yes,yes,yes,True,True
+412,synpic24390.jpg,CHEST,is this image a ct scan?,no,yes,no,False,True
+1916,synpic15006.jpg,CHEST,is there deviation in the trachea?,no,no,no,True,True
+618,synpic31248.jpg,CHEST,can you appreciate a pleural effusion anywhere?,no,no,no,True,True
+599,synpic57935.jpg,HEAD,can the lateral ventricles be seen?,yes,yes,yes,True,True
+1324,synpic45364.jpg,ABD,are there abnormal findings?,yes,yes,yes,True,True
+1606,synpic12210.jpg,CHEST,are nodules present in both lungs?,yes,no,yes,False,True
+197,synpic49914.jpg,CHEST,is this a chest x-ray?,yes,yes,yes,True,True
+1382,synpic28718.jpg,ABD,are air fluid levels depicted in this image?,yes,yes,yes,True,True
+1226,synpic33302.jpg,CHEST,does this image show a pneumothorax?,no,yes,no,False,True
+1636,synpic23053.jpg,CHEST,are the ribs broken?,no,no,no,True,True
+691,synpic56388.jpg,HEAD,are the sulci blunted?,yes,no,yes,False,True
+1218,synpic45544.jpg,HEAD,are the cortexes atrophied here?,no,no,no,True,True
+749,synpic32108.jpg,ABD,is there pathology of the gallbladder?,no,no,yes,True,False
+1641,synpic32970.jpg,CHEST,is there air present under the diaphragm?,no,no,no,True,True
+1456,synpic24967.jpg,ABD,is the right conal fascia inflammed?,yes,no,yes,False,True
+633,synpic33226.jpg,CHEST,are both lungs abnormally inflated?,no,yes,yes,False,False
+2027,synpic55948.jpg,HEAD,are the ventricles the same size?,no,yes,yes,False,False
+64,synpic30324.jpg,ABD,is there evidence of herniation of the small bowel into the abdominal wall?,no,yes,no,False,True
+1638,synpic33422.jpg,CHEST,is there adequate inspiration?,yes,no,no,False,False
+1441,synpic23648.jpg,ABD,is this a ct image?,yes,no,yes,False,True
+734,synpic27597.jpg,ABD,is there a mass demonstrated?,yes,yes,yes,True,True
+135,synpic50962.jpg,HEAD,is the midbrain identified in this section?,yes,yes,yes,True,True
+1476,synpic15006.jpg,CHEST,is there cardiomegaly?,yes,no,no,False,False
+1266,synpic51212.jpg,HEAD,is there edema present near the lesion?,yes,yes,no,True,False
+130,synpic26925.jpg,HEAD,is the lesion causing significant brainstem herniation?,no,no,yes,True,False
+172,synpic39088.jpg,ABD,is the abdominal aorta large in size?,no,no,yes,True,False
+1703,synpic55948.jpg,HEAD,is this a normal image?,no,no,yes,True,False
+807,synpic28355.jpg,CHEST,is this xray suggestive of aortic dissection?,no,yes,no,False,True
+650,synpic32962.jpg,CHEST,is there a widened mediastinum?,yes,yes,yes,True,True
+2224,synpic23008.jpg,ABD,is the bowel distended?,no,yes,no,False,True
+257,synpic27013.jpg,HEAD,is the mass enhancing?,no,no,no,True,True
+2169,synpic23631.jpg,HEAD,is there bleeding present in this patient's brain?,no,no,no,True,True
+930,synpic45634.jpg,HEAD,is this image normal?,no,no,no,True,True
+833,synpic35155.jpg,ABD,is the appendix seen in this image ruptured?,no,yes,yes,False,False
+1618,synpic29771.jpg,ABD,is there free air in the abdomen?,no,no,no,True,True
+1709,synpic55464.jpg,CHEST,is there cardiomegaly?,no,no,yes,True,False
+233,synpic59356.jpg,HEAD,is there a mass?,yes,yes,yes,True,True
+1677,synpic16810.jpg,CHEST,is there any adenopathy?,no,no,no,True,True
+668,synpic51872.jpg,CHEST,is there a lung mass?,yes,yes,yes,True,True
+1630,synpic20626.jpg,HEAD,is the lesion uniform in density?,no,yes,no,False,True
+432,synpic47783.jpg,CHEST,is there a mass in the right hilum?,no,yes,no,False,True
+608,synpic38630.jpg,ABD,is this a neoplastic process?,no,no,no,True,True
+671,synpic43433.jpg,ABD,is the bowel obstructed?,yes,yes,yes,True,True
+1577,synpic22828.jpg,ABD,is the left renal cyst uniform?,yes,no,yes,False,True
+146,synpic25534.jpg,ABD,is there enlargement of the right renal pelvis?,yes,no,no,False,False
+1501,synpic9872.jpg,HEAD,is there a shift of midline structures?,no,no,yes,True,False
+1942,synpic42951.jpg,HEAD,is a noncontrast ct the first imaging test for a suspected brain bleed?,yes,no,no,False,False
+1163,synpic29795.jpg,ABD,is the mass surrounding the aorta?,no,no,no,True,True
+566,synpic60423.jpg,CHEST,is the heart size increased?,no,no,no,True,True
+1955,synpic32012.jpg,ABD,are there any abnormalities seen in the spleen?,no,no,yes,True,False
+1237,synpic45610.jpg,CHEST,is the diaphragm flat on either side?,no,no,no,True,True
+797,synpic21042.jpg,CHEST,does this image show a pneumothorax?,no,yes,no,False,True
+414,synpic57520.jpg,HEAD,is there blood present?,no,no,no,True,True
+544,synpic50943.jpg,CHEST,can a pulmonary mass be appreciated?,no,yes,yes,False,False
+1786,synpic59126.jpg,CHEST,is the heart contour backwards?,yes,yes,yes,True,True
+1570,synpic24729.jpg,ABD,is there evidence of free peritoneal fluid?,no,no,no,True,True
+1411,synpic24967.jpg,ABD,is there contrast in this image,yes,yes,yes,True,True
+1714,synpic26764.jpg,CHEST,are the costophrenic angles preserved?,yes,yes,yes,True,True
+351,synpic41050.jpg,ABD,is there contrast in the appendix?,no,yes,yes,False,False
+1591,synpic27646.jpg,CHEST,is there an air-fluid level?,no,yes,no,False,True
+470,synpic31916.jpg,CHEST,is this film properly exposed?,yes,yes,no,True,False
+24,synpic39460.jpg,HEAD,is this the brain?,yes,no,no,False,False
+2026,synpic55948.jpg,HEAD,are the ventricles symmetrical?,no,yes,yes,False,False
+744,synpic32108.jpg,ABD,does this image show a normal gallbladder?,yes,yes,yes,True,True
+1134,synpic37275.jpg,ABD,is the pelvis of the left kidney dilated?,no,no,no,True,True
+94,synpic19605.jpg,ABD,is the liver parenchyma homogenous and normal?,yes,yes,yes,True,True
+1538,synpic39757.jpg,HEAD,are the orbits in view of this image?,yes,yes,yes,True,True
+1464,synpic25105.jpg,ABD,does the liver look normal?,yes,yes,yes,True,True
+1170,synpic16221.jpg,CHEST,is the trachea deviated from midline?,no,no,no,True,True
+1871,synpic48714.jpg,HEAD,does this ct use iv contrast material?,no,yes,yes,False,False
+61,synpic34515.jpg,ABD,any observed degenerative changes in the vertebral body?,no,no,yes,True,False
+507,synpic58261.jpg,HEAD,are the lateral ventricles compressed?,yes,yes,no,True,False
+622,synpic57935.jpg,HEAD,did the problem originate in the brain?,no,yes,no,False,True
+632,synpic47196.jpg,ABD,is this confirmed appendicitis?,no,yes,no,False,True
+75,synpic16174.jpg,CHEST,is the descending aortic silhouette of normal contour?,yes,yes,yes,True,True
+193,synpic45162.jpg,ABD,are there gallstones?,yes,yes,yes,True,True
+2,synpic29265.jpg,CHEST,is there evidence of a pneumothorax,no,no,no,True,True
+1103,synpic38069.jpg,HEAD,is the size of the ventricle abnormal?,yes,yes,no,True,False
+1457,synpic24967.jpg,ABD,is inflammation present at the right conal fascia?,yes,no,yes,False,True
+937,synpic57813.jpg,HEAD,does the r vertebral artery appear normal?,no,yes,yes,False,False
+1293,synpic32081.jpg,CHEST,is there an abnormality?,yes,yes,yes,True,True
+692,synpic56388.jpg,HEAD,is there blunting of the sulci?,yes,no,yes,False,True
+377,synpic23803.jpg,CHEST,is the free air under the left hemidiaphragm pathologic?,no,no,yes,True,False
+1549,synpic31400.jpg,CHEST,is there a cavitary lesion?,yes,yes,yes,True,True
+419,synpic33689.jpg,ABD,is the duodenum edematous?,yes,yes,yes,True,True
+1019,synpic37605.jpg,HEAD,is there enhancement of the lesion?,no,yes,no,False,True
+121,synpic25534.jpg,ABD,is there evidence of pneumoperitoneum?,yes,no,no,False,False
+247,synpic23130.jpg,ABD,is this a normal image?,no,no,no,True,True
+288,synpic28695.jpg,ABD,is the mass calcified?,yes,no,no,False,False
+80,synpic34947.jpg,HEAD,are the vertebral arteries patent in this section?,yes,yes,yes,True,True
+648,synpic32962.jpg,CHEST,do you see hylar lymphadenopathy in this image?,yes,no,yes,False,True
+542,synpic33226.jpg,CHEST,is the heart a normal size?,yes,no,no,False,False
+1429,synpic31757.jpg,ABD,are the borders of the mass well-defined and is the interior of the mass homogenous?,no,yes,no,False,True
+560,synpic60423.jpg,CHEST,can you appreciate a pleural effusion?,no,no,no,True,True
+1728,synpic33892.jpg,ABD,are calcifications present?,yes,yes,yes,True,True
+1430,synpic31757.jpg,ABD,is the interior of the mass homogenous?,no,yes,no,False,True
+1592,synpic27402.jpg,CHEST,is there anything wrong with the lungs?,no,no,no,True,True
+460,synpic45557.jpg,CHEST,is the costophrenic angle blunted?,yes,no,no,False,False
+914,synpic53033.jpg,HEAD,is this consistent with an acute infarction?,yes,yes,yes,True,True
+1328,synpic34054.jpg,ABD,is there evidence of inflammation?,yes,no,no,False,False
+1751,synpic40500.jpg,HEAD,was this image taken from a superior-most section of the brain?,no,yes,yes,False,False
+1583,synpic32727.jpg,ABD,is there evidence of pneumoperitoneum?,no,no,yes,True,False
+1106,synpic33429.jpg,CHEST,is there free air under the diaphragm?,no,no,no,True,True
+467,synpic21902.jpg,ABD,is the liver normal in size?,no,no,yes,True,False
+1377,synpic23008.jpg,ABD,is this an axial plane,yes,yes,yes,True,True
+659,synpic51926.jpg,ABD,is the stomach wall thickened?,yes,yes,no,True,False
+1321,synpic27646.jpg,CHEST,is this an mri?,no,no,no,True,True
+327,synpic17664.jpg,CHEST,do the lung markings extend to the periphery?,yes,yes,no,True,False
+704,synpic39301.jpg,HEAD,is this an axial image?,yes,yes,no,True,False
+1489,synpic54391.jpg,HEAD,is this process bilateral?,yes,no,no,False,False
+1298,synpic34054.jpg,ABD,is there free air present?,no,no,no,True,True
+957,synpic53097.jpg,HEAD,is the mass hemorrhagic?,no,yes,no,False,True
+660,synpic51926.jpg,ABD,is there thickening of the gastric wall?,yes,yes,no,True,False
+739,synpic41325.jpg,HEAD,is there involvement of the caudate nucleus?,yes,no,yes,False,True
+186,synpic31400.jpg,CHEST,any abnormal findings in the lower lung fields?,no,no,yes,True,False
+1944,synpic15006.jpg,CHEST,is the heart size abnormal?,yes,no,no,False,False
+415,synpic45557.jpg,CHEST,are the borders of the heart clearly visualized?,yes,no,no,False,False
+1769,synpic53228.jpg,CHEST,was the patient positioned inappropriately?,no,yes,yes,False,False
+693,synpic27597.jpg,ABD,is the mass cystic?,yes,yes,yes,True,True
+125,synpic34515.jpg,ABD,are feces located in the colon?,yes,yes,yes,True,True
+476,synpic42182.jpg,ABD,is the patient's kidney this large mass to the right?,yes,no,yes,False,True
+1129,synpic24350.jpg,CHEST,is a pneumothorax present?,no,no,yes,True,False
+1737,synpic24390.jpg,CHEST,is the trachea midline?,yes,yes,yes,True,True
+689,synpic23989.jpg,CHEST,does this constitute a pulmonary pathology?,yes,no,no,False,False
+425,synpic13385.jpg,CHEST,is subdiaphragmatic air present on the left side?,no,no,no,True,True
+994,synpic17153.jpg,HEAD,does this image show edema?,yes,yes,yes,True,True
+2108,synpic23989.jpg,CHEST,is this a tension pneumothorax?,no,no,no,True,True
+1938,synpic26697.jpg,ABD,is this an axial plane image?,yes,yes,yes,True,True
+1702,synpic56388.jpg,HEAD,do the ventricles have blood in them?,yes,yes,yes,True,True
+1244,synpic55583.jpg,HEAD,are there lesions in this image?,yes,yes,yes,True,True
+715,synpic27597.jpg,ABD,is there calcification,yes,no,yes,False,True
+306,synpic59356.jpg,HEAD,is there mass effect?,yes,no,yes,False,True
+1292,synpic32081.jpg,CHEST,is anything wrong in the image?,yes,no,yes,False,True
+938,synpic57813.jpg,HEAD,is the right vertebral artery normal?,no,no,yes,True,False
+261,synpic57368.jpg,HEAD,are the lesions ring-enhancing?,yes,no,no,False,False
+1598,synpic31116.jpg,HEAD,is this image abnormal?,yes,yes,yes,True,True
+1744,synpic32084.jpg,CHEST,are there multiple circumferential opacities located throughout all lung fields?,yes,yes,yes,True,True
+1341,synpic22794.jpg,ABD,is air visible in the bowels?,yes,no,yes,False,True
+1515,synpic22037.jpg,CHEST,is there a rib fracture?,no,no,no,True,True
+1332,synpic53207.jpg,HEAD,is the image in the axial plane?,yes,yes,yes,True,True
+1603,synpic48091.jpg,HEAD,is there a fracture of the skull?,no,no,yes,True,False
+23,synpic42202.jpg,CHEST,is there cardiomyopathy?,yes,no,no,False,False
+433,synpic47783.jpg,CHEST,is there evidence of a mass lesion at the right hilum?,no,no,no,True,True
+2184,synpic56116.jpg,HEAD,is the occipital lobe visible in this image?,no,yes,no,False,True
+178,synpic40272.jpg,CHEST,are the heart and lungs displayed well in this film,yes,yes,yes,True,True
+270,synpic54823.jpg,ABD,is there a pelvic fracture?,no,no,yes,True,False
+2229,synpic28718.jpg,ABD,is fat stranding depicted in this image?,no,yes,yes,False,False
+1580,synpic33302.jpg,CHEST,is there a calcification on the upper left lobe?,no,no,no,True,True
+133,synpic40272.jpg,CHEST,is there blunting of the left costophrenic angle?,yes,no,yes,False,True
+480,synpic60096.jpg,HEAD,is there swelling of the choroid fissure?,no,no,no,True,True
+58,synpic34947.jpg,HEAD,is this an image of the cerebellum,yes,yes,no,True,False
+1389,synpic25105.jpg,ABD,is air present in the bowel?,yes,no,yes,False,True
+836,synpic48122.jpg,ABD,can you see intraperitoneal bleeding in this ct?,no,yes,yes,False,False
+697,synpic46539.jpg,CHEST,is this lesion loculated,no,yes,yes,False,False
+2024,synpic18461.jpg,CHEST,is the right costophrenic angle sharp?,no,no,no,True,True
+605,synpic60423.jpg,CHEST,is this image sufficient to diagnose pericardial effusion?,no,no,no,True,True
+1640,synpic38531.jpg,CHEST,are there rib fractures present?,no,no,yes,True,False
+2227,synpic42210.jpg,CHEST,is cardiomegaly present?,yes,no,yes,False,True
+34,synpic25821.jpg,CHEST,is there evidence of any fractures of the ribs?,no,no,no,True,True
+852,synpic19853.jpg,ABD,are these normal kidney findings?,no,no,yes,True,False
+597,synpic30215.jpg,ABD,do the kidneys appear to be normal?,yes,yes,no,True,False
+1858,synpic42290.jpg,ABD,is this a contrast enhanced image?,yes,yes,yes,True,True
+1605,synpic38630.jpg,ABD,is this a contrast-enhanced ct?,yes,yes,no,True,False
+1098,synpic22791.jpg,ABD,is free air present in this image?,no,no,yes,True,False
+1556,synpic19232.jpg,CHEST,is the heart enlarged?,yes,no,no,False,False
+1471,synpic52988.jpg,CHEST,is the et tube properly placed?,yes,yes,yes,True,True
+736,synpic32962.jpg,CHEST,doe this image depict an interstitial lung process?,yes,yes,yes,True,True
+908,synpic54004.jpg,HEAD,do the enhanced muscles appear enlarged?,yes,yes,yes,True,True
+391,synpic24220.jpg,ABD,is the gallbladder present?,yes,no,no,False,False
+98,synpic26158.jpg,ABD,is there evidence of ectopic tissue present in surrounding organs?,no,no,no,True,True
+1046,synpic42805.jpg,CHEST,is the heart enlarged?,no,no,no,True,True
+596,synpic30215.jpg,ABD,are the kidneys normal?,yes,yes,no,True,False
+1842,synpic32727.jpg,ABD,was this patient given iv contrast?,yes,yes,yes,True,True
+1108,synpic16221.jpg,CHEST,is this an axial image?,no,yes,no,False,True
+1241,synpic53207.jpg,HEAD,are the ventricles unaltered?,no,yes,yes,False,False
+1726,synpic33226.jpg,CHEST,is the heart clearly visible?,no,no,no,True,True
+1483,synpic22967.jpg,ABD,was the patient given iv contrast?,yes,yes,yes,True,True
+0,synpic54610.jpg,HEAD,are regions of the brain infarcted?,yes,yes,yes,True,True
+115,synpic42245.jpg,CHEST,are any of the patient's ribs fractured?,no,no,no,True,True
+1784,synpic22828.jpg,ABD,is this patient in a supine position?,yes,no,no,False,False
+1145,synpic33331.jpg,CHEST,are any of the ribs fractured?,no,no,no,True,True
+500,synpic31916.jpg,CHEST,is the right lung normal in size?,no,no,no,True,True
+617,synpic44865.jpg,CHEST,can the left ribs be evaluated?,no,yes,no,False,True
+290,synpic29219.jpg,ABD,are there normal number of kidneys?,yes,yes,yes,True,True
+1567,synpic60703.jpg,HEAD,are the lateral ventricles viewed in this section?,yes,yes,yes,True,True
+209,synpic21734.jpg,ABD,is the mass calcified?,yes,no,yes,False,True
+1227,synpic33302.jpg,CHEST,is there a pneumothorax present?,no,no,no,True,True
+954,synpic45914.jpg,HEAD,any evidence of epidural or subdural hematoma?,no,no,no,True,True
+483,synpic47737.jpg,HEAD,is there swelling around the lesion?,no,yes,no,False,True
+57,synpic25821.jpg,CHEST,are there at least 8 ribs visible for good inspiratory effort?,yes,yes,no,True,False
+103,synpic30324.jpg,ABD,is there evidence of air in the peritoneal cavity?,no,no,no,True,True
+1775,synpic32084.jpg,CHEST,is there right hemidiaphragm elevation?,yes,yes,no,True,False
+31,synpic21776.jpg,CHEST,are >12 ribs present in the image?,yes,no,yes,False,True
+413,synpic57520.jpg,HEAD,is there evidence of hematoma?,no,no,no,True,True
+1710,synpic47974.jpg,ABD,are the hepatic lesions ring enhancing?,no,no,no,True,True
+1482,synpic17675.jpg,CHEST,are there any fractures in this image?,no,no,no,True,True
+2060,synpic51774.jpg,CHEST,is the heart displaced?,no,no,no,True,True
+81,synpic34947.jpg,HEAD,are the vertebral arteries in view?,yes,yes,yes,True,True
+35,synpic25821.jpg,CHEST,is there any intraparenchymal abnormalities in the lung fields?,no,no,no,True,True
+1040,synpic31394.jpg,CHEST,does the heart look enlarged?,no,yes,no,False,True
+537,synpic42182.jpg,ABD,is the left kidney affected?,no,no,yes,True,False
+1812,synpic41667.jpg,CHEST,is this a chest radiograph?,yes,yes,yes,True,True
+258,synpic49914.jpg,CHEST,are the lungs normal?,no,no,no,True,True
+1766,synpic31232.jpg,ABD,is the appendix normal in size?,yes,no,no,False,False
+67,synpic39088.jpg,ABD,is there evidence of air fluid levels in the patient's bowel?,yes,yes,yes,True,True
+1195,synpic29771.jpg,ABD,are there any skeletal joints in the ct?,no,no,no,True,True
+1002,synpic24248.jpg,ABD,are the walls of the colon thickened?,yes,yes,yes,True,True
+552,synpic50943.jpg,CHEST,is the heart enlarged?,yes,no,no,False,False
+318,synpic40314.jpg,ABD,is the surrounding phlegmon normal?,no,no,yes,True,False
+145,synpic25534.jpg,ABD,is there slight dilation of the right renal pelvis?,yes,no,yes,False,True
+1305,synpic51212.jpg,HEAD,is this image in the transverse plane?,yes,yes,no,True,False
+394,synpic19782.jpg,CHEST,is there free air in the supraclavicular fossae?,yes,no,no,False,False
+595,synpic16810.jpg,CHEST,can you evaluate the kidneys 	bladde r	or ureters in this image?,no,yes,no,False,True
+1208,synpic33481.jpg,CHEST,is the aorta abnormally wide?,no,no,no,True,True
+493,synpic41772.jpg,ABD,is the abdomen distended?,no,yes,no,False,True
+1733,synpic19114.jpg,CHEST,are the findings normal?,no,no,no,True,True
+2068,synpic31248.jpg,CHEST,is there hyperinflation of the lung(s)?,no,yes,no,False,True
+2001,synpic31928.jpg,HEAD,is this a sagittal plane image?,no,yes,no,False,True
+923,synpic40520.jpg,CHEST,is the trachea located normally?,yes,yes,yes,True,True
+593,synpic25758.jpg,ABD,is the patient lying down?,yes,yes,no,True,False
+1153,synpic20375.jpg,HEAD,are the ventricles enlarged?,no,yes,no,False,True
+71,synpic34713.jpg,ABD,is there evidence of air in the peritoneum?,yes,no,yes,False,True
+372,synpic21995.jpg,ABD,is the liver abnormal?,no,yes,no,False,True
+1651,synpic39086.jpg,ABD,is this patient lying supine?,yes,no,yes,False,True
+541,synpic53978.jpg,HEAD,is there any lesion to bone structures?,no,no,no,True,True
+631,synpic47196.jpg,ABD,can a diagnosis of appendicitis be made from this image?,no,no,no,True,True
+1081,synpic24248.jpg,ABD,is there pericolic fat stranding?,yes,yes,yes,True,True
+1235,synpic24350.jpg,CHEST,is there a pleural effusion?,no,no,no,True,True
+2019,synpic33889.jpg,ABD,are these normal looking kidneys?,yes,yes,yes,True,True
+1720,synpic44995.jpg,HEAD,is there restricted diffusion?,no,no,yes,True,False
+1210,synpic24350.jpg,CHEST,is the trachea normal?,yes,no,yes,False,True
+634,synpic40096.jpg,HEAD,can you visualize the 4th ventricle?,no,yes,no,False,True
+1785,synpic22828.jpg,ABD,is the patient lying supine?,yes,yes,yes,True,True
